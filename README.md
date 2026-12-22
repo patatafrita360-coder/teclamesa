@@ -1,5 +1,7 @@
 # TeclaMesa
 
+**Ábrela en vivo (sin instalar nada):** [https://patatafrita360-coder.github.io/teclamesa/](https://patatafrita360-coder.github.io/teclamesa/)
+
 Convierte cualquier mesa despejada en un teclado **QWERTY español (con `Ñ`)** en tiempo real directamente desde el navegador. Combina seguimiento local de ambas manos (**MediaPipe HandLandmarker**), detección acústica del golpecito en la mesa (**Web Audio API**), homografía proyectiva 2D y decodificación contextual con **Gemini**.
 
 El vídeo de tu cámara y el audio del micrófono **se procesan 100 % en local** en el modo principal; a la API de Gemini únicamente se envían las probabilidades de las teclas pulsadas (unos pocos bytes por palabra). Además incluye un **modo experimental de clip de vídeo a 16 FPS** para comparar directamente la comprensión nativa de vídeo+audio de Gemini.
